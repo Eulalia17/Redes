@@ -4,7 +4,7 @@ icon: utility-pole
 
 # Actividad 3 - M0370T1A2
 
-<figure><img src="../../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (18) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Objetivo
 

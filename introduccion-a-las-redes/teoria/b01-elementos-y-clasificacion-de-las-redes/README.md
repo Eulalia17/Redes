@@ -8,12 +8,9 @@ icon: router
 
 * Dispositivos finales  : PC, teléfono móvil,  &#x20;televisor inteligente,  &#x20;relojes que registran los  &#x20;recorridos que hacemos  &#x20;cuando salimos a hacer  &#x20;deporte.
 * Dispositivos  &#x20;intermedios:&#x20;  &#x20;Routers, firewalls,  &#x20;switches, IDS, puntos de  &#x20;acceso inalámbricos, etc.
-*   Medios de red    : Cables de cobre, fibra    &#x20;óptica, conexiones    &#x20;inalámbricas.&#x20;
-
-    * Guiados
-    * No Guiados
-
-
+* Medios de red  : Cables de cobre, fibra  &#x20;óptica, conexiones  &#x20;inalámbricas.&#x20;
+  * Guiados
+  * No Guiados
 
 ## Medios de transmisión
 
@@ -27,25 +24,23 @@ características y de la calidad&#x20;de la transmisión en cuanto&#x20;a:
 5. Coste.
 6. Facilidad de la   &#x20;instalación.
 
-
-
 ## Clasificación de las redes
 
 ### Clasificación de las redes
 
-<figure><img src="../../../.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (8) (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (9) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### Clasificación de las redes: por el alcance y extensión
 
-<figure><img src="../../../.gitbook/assets/image (10).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (10) (1).png" alt=""><figcaption></figcaption></figure>
 
 La localización geográfica de la red es un factor&#x20;importante puesto que tiene en cuenta la distancia&#x20;que hay entre los dispositivos finales que&#x20;intercambian información.
 
 ### Clasificación de las redes: por el alcance y extensión
 
-<figure><img src="../../../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (11) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### PAN | WPAN
 

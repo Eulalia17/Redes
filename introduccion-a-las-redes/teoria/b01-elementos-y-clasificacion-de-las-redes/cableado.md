@@ -18,11 +18,11 @@ STP --> CAT 6 / CAT 6a; TIA/EIA 568; 4 pares trenzados con blindaje individual p
 
 Cable amarillo --> CAT.5; UTP; EIA|TIA; 568B;AWM; 24AWG.
 
-<figure><img src="../../../.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (12) (1).png" alt=""><figcaption></figcaption></figure>
 
 
 
-<figure><img src="../../../.gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (14) (1).png" alt=""><figcaption></figcaption></figure>
 
 Tipos de cable de cobre -UTP- FTP- STP
 
@@ -39,7 +39,7 @@ RJ45 - RJ49 - RJ11 - RS232 (Consola)
 El tipo de cable que se utiliza en la conexión determina el tipo de tarjeta de red que necesitamos.\
 Los tipos de cableados más utilizados son:
 
-<figure><img src="../../../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (15) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Cable de cobre
 
@@ -62,12 +62,12 @@ Desventajas:
 La información se transmite como corriente eléctrica, limitando el alcance,&#x20;porque la señal eléctrica se va degradando por la resistencia del cable.\
 Para evitar estos problemas, los cables no pueden tener una longitud&#x20;superior a la que se determina en su certificación.
 
-<figure><img src="../../../.gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (16) (1).png" alt=""><figcaption></figcaption></figure>
 
 Otro problema que se presenta en los&#x20;cables de cobre es la diafonía&#x20;(crosstalk, en su término en inglés).\
 Esta es una perturbación ocasionada&#x20;por los campos eléctricos o magnéticos&#x20;generados por un cable adyacente.
 
-<figure><img src="../../../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (17) (1).png" alt=""><figcaption></figcaption></figure>
 
 Según cómo se distribuyen los&#x20;cables en el conector, tendremos&#x20;tres tipos de cables de par&#x20;trenzado.
 
@@ -103,7 +103,7 @@ Existen varios estándares pero&#x20;el que más se utiliza es el&#x20;estánd
 
 Las normas de cableado&#x20;estructurado definen como se&#x20;deben instalar las redes en&#x20;edificios y van desde los cables,&#x20;conectores y demás elementos&#x20;para asegurar la instalación&#x20;óptima y libre de fallos
 
-<figure><img src="../../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### UTP – T568
 

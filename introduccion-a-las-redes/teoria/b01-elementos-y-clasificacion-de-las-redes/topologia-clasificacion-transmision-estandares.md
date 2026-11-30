@@ -197,13 +197,13 @@ las páginas web,\
 el correo electrónico,\
 la mensajería instantánea.
 
-<figure><img src="../../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
 
 Cuando hablamos de las conexiones de red desde Internet en una empresa, podemos&#x20;diferenciar tres tipos de redes:\
 intranet&#x20;o extranet&#x20;o Internet\
 Y aunque los nombres son parecidos, deberemos diferenciarlospor su modo de acceso.
 
-<figure><img src="../../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Red privada de una&#x20;empresa, a la que solo&#x20;pueden acceder los&#x20;usuarios de la propia&#x20;empresa.\
 Muchas veces, el acceso&#x20;a esta red se hace a&#x20;través de Internet\
@@ -222,7 +222,7 @@ No quiere decir que&#x20;podamos acceder a&#x20;toda la información&#x20;pub
 
 Por ejemplo
 
-<figure><img src="../../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Protocolos
 
