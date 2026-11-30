@@ -34,7 +34,7 @@
   * [Un reto .... ciber](introduccion-a-las-redes/actividad/un-reto-....-ciber.md)
 * [Laboratorio](introduccion-a-las-redes/laboratorio/README.md)
   * [👩‍🔧 El Detrás de Escenas de Nuestro Servidor y Servidores de Red](introduccion-a-las-redes/laboratorio/el-detras-de-escenas-de-nuestro-servidor-y-servidores-de-red.md)
-  * [Un](introduccion-a-las-redes/laboratorio/un.md)
+  * [Actividad: Análisis técnico de dispositivos físicos de red](introduccion-a-las-redes/laboratorio/actividad-analisis-tecnico-de-dispositivos-fisicos-de-red.md)
 * [Cisco](introduccion-a-las-redes/cisco/README.md)
   * [Ejemplo 1](introduccion-a-las-redes/cisco/ejemplo-1.md)
   * [Arquitectura y Especificaciones de Dispositivos de Red.](introduccion-a-las-redes/cisco/arquitectura-y-especificaciones-de-dispositivos-de-red..md)

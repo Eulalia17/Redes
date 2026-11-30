@@ -1,8 +1,8 @@
-# Un
+# Actividad: Análisis técnico de dispositivos físicos de red
 
-## **Inspección física e identificación**
+## **1- Inspección física e identificación**
 
-### Fabricante y modelo exacto
+### 1.1- Fabricante y modelo exacto
 
 * Fabricante: Cisco Systems, Inc.
 * Familia: Cisco Catalyst 2960-X Series.
@@ -12,7 +12,7 @@
 
 <figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
 
-### Número de serie y revisión de hardware
+### 1.2- Número de serie y revisión de hardware
 
 * Revisión de hardware (VID): `V06` (figura junto al PID en la etiqueta trasera como `WS-C2960X-24PS-L V06`).
 * Número de serie (S/N): En la etiqueta central trasera se distingue el prefijo `FCW...` (formato estándar de 11 caracteres de Cisco, por ejemplo `FCW2238...`), aunque la resolución de la foto trasera difumina los últimos dígitos.
@@ -24,14 +24,14 @@
 
 
 
-### Tipo de dispositivo y finalidad
+### 1.3- Tipo de dispositivo y finalidad
 
 * Tipo: Switch (conmutador) de red gestionable de Capa 2 con capacidades básicas de enrutamiento estático (licencia _LAN Base_).
 * Finalidad: Interconectar equipos dentro de una red de área local (LAN) empresarial o de campus, segmentar el tráfico mediante VLANs, gestionar calidad de servicio (QoS) y suministrar alimentación eléctrica a través del cable de red (PoE+ / IEEE 802.3at, hasta 370 W totales) a dispositivos como puntos de acceso Wi-Fi, teléfonos IP o cámaras de videovigilancia. Además, permite apilamiento físico (_FlexStack-Plus_) de hasta 8 unidades.
 
 
 
-### Dimensiones y características físicas
+### 1.4- Dimensiones y características físicas
 
 * Dimensiones (Ancho × Profundidad × Alto): $$ $44,5\text{ cm} \times 36,8\text{ cm} \times 4,5\text{ cm}$ $$ ($$ $17,5'' \times 14,5'' \times 1,75''$ $$).
 * Chasis: Carcasa metálica de acero en acabado gris oscuro/antracita en la parte superior y frontal, con base galvanizada plateada.
@@ -58,7 +58,7 @@
 
 
 
-### Peso y formato
+### 1.5- Peso y formato
 
 * Peso: $$ $5,8\text{ kg}$ $$ ($$ $12,8\text{ lb}$ $$) sin embalaje.
 * Formato: Montaje en rack de 19 pulgadas, ocupando 1U de altura. En las imágenes tiene instaladas las dos orejetas metálicas laterales (_rack-mount brackets_) con sus respectivos tornillos.
@@ -69,7 +69,7 @@
 
 
 
-### Estado físico y antigüedad aproximada
+### 1.6- Estado físico y antigüedad aproximada
 
 * Estado físico: Bueno en general. El chasis no presenta abolladuras estructurales ni óxido; muestra únicamente roces superficiales leves en la tapa superior propios de su manipulación o instalación en armario rack. Las etiquetas reglamentarias y los puertos RJ-45 y SFP se conservan íntegros y limpios. Incluye una etiqueta adicional de _Fujitsu_ en la base, habitual cuando el equipo ha sido suministrado o mantenido a través de un integrador.
 * Antigüedad aproximada: La serie Catalyst 2960-X se comercializó entre 2013 y 2021 (su fin de soporte oficial está fijado en octubre de 2027). Por el formato de la etiqueta trasera con códigos QR pequeños y la revisión de hardware `V06` (además del rango de serial `FCW22...`), esta unidad fue fabricada alrededor de 2018–2019 (aproximadamente 7–8 años de antigüedad).
@@ -78,7 +78,7 @@
 
 
 
-### Indicadores luminosos (LED): qué representa cada uno
+### 1.7- Indicadores luminosos (LED): qué representa cada uno
 
 En el frontal (extremo izquierdo, junto al logotipo de Cisco y el botón _Mode_, además de los LEDs individuales sobre cada puerto) se encuentran los siguientes indicadores:
 
@@ -101,7 +101,7 @@ En el frontal (extremo izquierdo, junto al logotipo de Cisco y el botón _Mode_,
 
 
 
-### Botones, interruptores y elementos de control
+### 1.8- Botones, interruptores y elementos de control
 
 * Botón `MODE` (panel frontal izquierdo): Es el único pulsador físico del equipo. Cumple dos funciones principales:
   1. Pulsación corta: Alterna cíclicamente la información que muestran los LEDs de los puertos entre _Status_ (`STAT`), _Duplex_ (`DUPLX`), _Speed_ (`SPEED`), _PoE_ (`POE`) y _Stack_ (`STACK`).
@@ -114,9 +114,9 @@ En el frontal (extremo izquierdo, junto al logotipo de Cisco y el botón _Mode_,
 
 
 
-## **Análisis de interfaces y conexiones**
+## **2- Análisis de interfaces y conexiones**
 
-### Inventario y clasificación de todos los puertos físicos
+### 2.1- Inventario y clasificación de todos los puertos físicos
 
 | Interfaz / Conector                             | Cantidad | Ubicación                     | Función / Categoría                                                     |
 | ----------------------------------------------- | -------- | ----------------------------- | ----------------------------------------------------------------------- |
@@ -130,7 +130,7 @@ En el frontal (extremo izquierdo, junto al logotipo de Cisco y el botón _Mode_,
 | Toma de corriente alterna IEC C14 (AC)          | 1        | Posterior (extremo derecho)   | Alimentación eléctrica principal del equipo.                            |
 | Conector RPS de 20 pines (DC)                   | 1        | Posterior (centro-derecha)    | Alimentación eléctrica redundante de respaldo.                          |
 
-### Velocidades, estándares soportados y diferenciación de conectores
+### 2.2- Velocidades, estándares soportados y diferenciación de conectores
 
 Puertos de acceso: RJ-45 (24 puertos)
 
@@ -152,13 +152,13 @@ Puertos de enlace ascendente: SFP vs. SFP+ (4 puertos)
   * Fibra monomodo: 1000BASE-LX/LH, 1000BASE-ZX
   * Cobre RJ-45: 1000BASE-T (mediante módulo SFP-GE-T)
 
-##### Puertos USB y de Consola
+### 2.3- Puertos USB y de Consola
 
 * Consola USB mini-Tipo B (frontal): Utiliza un controlador UART-a-USB interno para emular un puerto serie virtual COM en el PC del administrador ($$ $9600\text{ baudios}$ $$, 8 bits de datos, sin paridad, 1 bit de parada, sin control de flujo).
 * Consola RJ-45 (trasero): Interfaz serie asíncrona bajo estándar RS-232 (EIA/TIA-232) que requiere un cable _rollover_ (azul plano de Cisco) conectado a un puerto serie DB9 o adaptador USB-Serie. _Importante:_ Solo puede estar activo un puerto de consola a la vez (tiene prioridad el mini-USB frontal cuando se conecta).
 * Puertos USB Tipo A (2 unidades frontales): Soportan el estándar USB 2.0 (hasta $$ $480\text{ Mbps}$ $$) para conectar memorias flash externas (formateadas en FAT32) destinadas a actualizar imágenes Cisco IOS, guardar copias de seguridad de la configuración (`running-config` / `startup-config`) o almacenar registros (_logs_).
 
-### Conexiones de alimentación eléctrica (externa e interna)
+### 2.4- Conexiones de alimentación eléctrica (externa e interna)
 
 Entrada Principal AC (Red eléctrica):
 
@@ -171,7 +171,7 @@ Entrada Redundante DC (RPS - _Redundant Power System_):
 * Conector: Toma hembra blanca de 20 pines (2 filas de 10 pines) con tornillos laterales de fijación.
 * Especificaciones eléctricas: Admite entrada directa en corriente continua de $$ $+12\text{ V DC} @ 11,25\text{ A}$ $$ y $$ $-53\text{ V DC} @ 7,3\text{ A}$ $$ desde una unidad externa _Cisco RPS 2300_, garantizando continuidad eléctrica instantánea sin corte si falla la fuente interna Lite-On.
 
-### Soporte PoE (_Power over Ethernet_) y estándares
+### 2.5- Soporte PoE (_Power over Ethernet_) y estándares
 
 * ¿Dispone de PoE?: Sí. La letra `P` en el código de modelo (`WS-C2960X-24PS-L`) y la serigrafía frontal (`PoE+ 370W`) confirman que los 24 puertos RJ-45 suministran energía eléctrica simultáneamente por el cable de par trenzado.
 * Estándares soportados:
@@ -180,14 +180,14 @@ Entrada Redundante DC (RPS - _Redundant Power System_):
   * Cisco Pre-standard PoE: Compatibilidad retroactiva con dispositivos antiguos de Cisco anteriores al estándar 802.3af.
 * Presupuesto de potencia (_PoE Budget_): Dispone de $$ $370\text{ W}$ $$ totales disponibles para repartir entre los 24 puertos (por ejemplo, permite alimentar simultáneamente 24 dispositivos PoE de $$ $15,4\text{ W}$ $$ o hasta 12 dispositivos PoE+ a máxima potencia de $$ $30\text{ W}$ $$).
 
-### Puertos dedicados de administración (_Out-of-Band Management_)
+### 2.6- Puertos dedicados de administración (_Out-of-Band Management_)
 
 Además de la administración _In-Band_ (a través de interfaces virtuales VLAN/SVI en los puertos frontales mediante SSH/Telnet/HTTPS/SNMP), el equipo dispone de interfaces físicas aisladas del plano de datos:
 
 1. Puerto Ethernet `MGMT` (10/100BASE-TX RJ-45 en el panel trasero): Interfaz de red dedicada exclusivamente a la gestión fuera de banda. Pertenece a una instancia de enrutamiento separada (`Fa0` o `Gi0/0` según versión de IOS) que no conmuta tráfico de usuarios, permitiendo administrar el switch por SSH o SNMP incluso si todos los puertos frontales están caídos o saturados.
 2. Puertos de consola física (Mini-USB frontal y RJ-45 trasero): Permiten el acceso directo a la interfaz de línea de comandos (CLI) para la configuración inicial (_Day-0_), diagnóstico de arranque o recuperación ante pérdida de conectividad IP.
 
-### Posibilidades de conexión con otros dispositivos (Topología)
+### 2.7- Posibilidades de conexión con otros dispositivos (Topología)
 
 Este switch está diseñado para operar en la capa de acceso de una arquitectura jerárquica de red, ofreciendo las siguientes interconexiones:
 
