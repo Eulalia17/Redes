@@ -1,3 +1,7 @@
+---
+icon: chart-fft
+---
+
 # Actividad: Análisis técnico de dispositivos físicos de red
 
 ## **1- Inspección física e identificación**
