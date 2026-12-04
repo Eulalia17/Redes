@@ -21,4 +21,4 @@ Nube — FW —  PC.
 
 
 
-Net skills todo el 1. Hasta la vuelta en enero.
+Net skills todo el 1. Hasta la vuelta en enero día 13 de enero.
