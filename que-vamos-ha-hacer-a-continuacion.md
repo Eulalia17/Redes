@@ -19,3 +19,6 @@ MAR-MAY:OSPF,ENR.EST,BGP,NAT/PAT,STP/HSRP
 
 Nube — FW —  PC.
 
+
+
+Net skills todo el 1. Hasta la vuelta en enero.
