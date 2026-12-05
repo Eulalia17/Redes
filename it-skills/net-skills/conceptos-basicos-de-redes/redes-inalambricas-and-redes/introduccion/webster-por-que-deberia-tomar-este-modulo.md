@@ -1,0 +1,7 @@
+# Webster - ¿Por Qué Debería Tomar este Módulo?
+
+Kishari acaba de terminar su turno de 10 horas en el hospital. Mientras camina hacia su auto, suena su teléfono móvil. Es su hijo, Shridhar, quien llama para recordarle que recoja la cena que él ordenó. Mientras verifican sus planes, Kishari se sube al auto y enciende el motor. Su conversación luego se transfiere desde su teléfono móvil a los altavoces de su automóvil. Ella confirma que recogerá la comida y que lo verá en una hora. Antes de irse, busca en el restaurante en Internet y hace clic en el enlace de indicaciones. Ella escucha las instrucciones que vienen a través de sus altavoces. “Su destino está a la izquierda”. Ella compra la comida y se va a su casa. Mientras Kishari y Shridhar disfrutan de la cena, Kishari le cuenta a Shridhar cómo está empezando a pensar en toda esta tecnología en el hogar y en el trabajo. Sabe cómo usarla, pero no comprende cómo funciona. Ella le da el ejemplo del teléfono móvil. Hoy ella respondió llamadas, envió mensajes de texto, hizo una búsqueda en Internet y la utilizó para llegar en automóvil. ¿Cómo hace todo esto? ¿Cómo se conecta el teléfono a todas estas cosas? Shridhar está familiarizado con los diferentes tipos de redes que utilizan los dispositivos móviles. Shridhar explica la red móvil 4G/5G, GPS, Bluetooth, NFC y Wi-Fi.
+
+Si no tiene un amigo o familiar como Shridhar para explicarle esto, ¡no se preocupe! En este módulo, aprenderá sobre las diferentes formas en que los dispositivos móviles se comunican. ¿Desea recibir más información?
+
+<br>
