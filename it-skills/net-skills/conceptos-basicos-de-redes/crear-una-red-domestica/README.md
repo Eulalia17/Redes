@@ -1,2 +1,0 @@
-# Crear una red doméstica
-
