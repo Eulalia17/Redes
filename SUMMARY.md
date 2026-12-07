@@ -125,3 +125,5 @@
         * [Estándares Inalámbricos](it-skills/net-skills/conceptos-basicos-de-redes/crear-una-red-domestica/estandares-inalambricos/README.md)
           * [Redes Wi-Fi](it-skills/net-skills/conceptos-basicos-de-redes/crear-una-red-domestica/estandares-inalambricos/redes-wi-fi.md)
           * [Configuración Inalámbrica](it-skills/net-skills/conceptos-basicos-de-redes/crear-una-red-domestica/estandares-inalambricos/configuracion-inalambrica.md)
+          * [Verifique su Comprensión - Estándares Inalámbricos](it-skills/net-skills/conceptos-basicos-de-redes/crear-una-red-domestica/estandares-inalambricos/verifique-su-comprension-estandares-inalambricos.md)
+        * [Configurar un Enrutador Doméstico](it-skills/net-skills/conceptos-basicos-de-redes/crear-una-red-domestica/configurar-un-enrutador-domestico.md)
