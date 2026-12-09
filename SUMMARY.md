@@ -163,3 +163,5 @@
         * [Encapsulación y la Trama de Ethernet](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/7-la-capa-de-acceso/encapsulacion-y-la-trama-de-ethernet/README.md)
           * [Encapsulación](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/7-la-capa-de-acceso/encapsulacion-y-la-trama-de-ethernet/encapsulacion.md)
           * [Verifique su Comprensión - Encapsulación y la Trama de Ethernet](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/7-la-capa-de-acceso/encapsulacion-y-la-trama-de-ethernet/verifique-su-comprension-encapsulacion-y-la-trama-de-ethernet.md)
+        * [La Capa de Acceso](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/7-la-capa-de-acceso/la-capa-de-acceso/README.md)
+          * [Verifique su Comprensión - La Capa de Acceso](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/7-la-capa-de-acceso/la-capa-de-acceso/verifique-su-comprension-la-capa-de-acceso.md)
