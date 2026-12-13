@@ -217,3 +217,4 @@
         * [Introducción](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/11-direcionamiento-dinamico-con-dhcp/introduccion/README.md)
           * [Webster - ¿Por Qué Debería Tomar este Módulo?](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/11-direcionamiento-dinamico-con-dhcp/introduccion/webster-por-que-deberia-tomar-este-modulo.md)
           * [¿Qué Aprenderé en este Módulo?](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/11-direcionamiento-dinamico-con-dhcp/introduccion/que-aprendere-en-este-modulo.md)
+        * [Direccionamiento Estático y Dinámico](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/11-direcionamiento-dinamico-con-dhcp/direccionamiento-estatico-y-dinamico.md)
