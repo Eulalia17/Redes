@@ -37,6 +37,7 @@
   * [👩‍🔧 El Detrás de Escenas de Nuestro Servidor y Servidores de Red](introduccion-a-las-redes/laboratorio/el-detras-de-escenas-de-nuestro-servidor-y-servidores-de-red.md)
   * [Actividad: Análisis técnico de dispositivos físicos de red](introduccion-a-las-redes/laboratorio/actividad-analisis-tecnico-de-dispositivos-fisicos-de-red.md)
   * [Arquitectura y Especificaciones de Dispositivos de Red.](introduccion-a-las-redes/laboratorio/arquitectura-y-especificaciones-de-dispositivos-de-red..md)
+  * [M0370T2A1-RouterFísico](introduccion-a-las-redes/laboratorio/m0370t2a1-routerfisico.md)
 * [Cisco](introduccion-a-las-redes/cisco/README.md)
   * [Ejemplo 1](introduccion-a-las-redes/cisco/ejemplo-1.md)
   * [Actividad 1 de Cisco](introduccion-a-las-redes/cisco/actividad-1-de-cisco/README.md)
