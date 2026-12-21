@@ -106,9 +106,9 @@ icon: chart-fft
 * Familia: Cisco Catalyst 2960-X Series.
 * Modelo exacto (PID): `WS-C2960X-24PS-L` (visible en la etiqueta de código de barras superior trasera y en la etiqueta inferior del chasis).
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
-
 <figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 1.2- Número de serie y revisión de hardware
 
