@@ -74,15 +74,15 @@ Código Markdown Entrante:
 
 <figure><img src="../../../.gitbook/assets/Captura de pantalla 2026-09-23 091618.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (1) (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../../.gitbook/assets/image (2) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (2) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## 5: El Flujo de Trabajo Basado en Cambios
 
 A diferencia de los procesadores tradicionales, GitBook utiliza un sistema seguro de borrador por ramas (\*Change Requests\*):
 
-<figure><img src="../../../.gitbook/assets/image (3) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../.gitbook/assets/image (3) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## 6: Plan de Aprendizaje Sugerido (Paso a Paso)
 
