@@ -260,3 +260,8 @@
           * [Entradas de la Tabla de Enrutamiento](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/14-enrutamiento-entre-redes/la-tabla-de-enrutamiento/entradas-de-la-tabla-de-enrutamiento.md)
           * [La puerta de enlace predeterminada](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/14-enrutamiento-entre-redes/la-tabla-de-enrutamiento/la-puerta-de-enlace-predeterminada.md)
           * [Verifique su Comprensión - Seleccione la Puerta de Enlace Predeterminada & La Tabla de Enrutamiento](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/14-enrutamiento-entre-redes/la-tabla-de-enrutamiento/verifique-su-comprension-seleccione-la-puerta-de-enlace-predeterminada-and-la-tabla-de-enrutamiento.md)
+        * [Crear una LAN](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/14-enrutamiento-entre-redes/crear-una-lan/README.md)
+          * [Redes de Area Local](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/14-enrutamiento-entre-redes/crear-una-lan/redes-de-area-local.md)
+          * [Segmentos de Red Locales y Remotos](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/14-enrutamiento-entre-redes/crear-una-lan/segmentos-de-red-locales-y-remotos.md)
+          * [Packet Tracer - Observar el flujo de tráfico en una red enrutada](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/14-enrutamiento-entre-redes/crear-una-lan/packet-tracer-observar-el-flujo-de-trafico-en-una-red-enrutada.md)
+          * [Packet Tracer - Crear una LAN](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/14-enrutamiento-entre-redes/crear-una-lan/packet-tracer-crear-una-lan.md)
