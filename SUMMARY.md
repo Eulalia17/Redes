@@ -284,4 +284,5 @@
           * [Interacción de Cliente y Servidor](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/16-servicios-de-la-capa-de-aplicacion/la-relacion-cliente-servidor/interaccion-de-cliente-y-servidor.md)
           * [URI, URN, y URL](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/16-servicios-de-la-capa-de-aplicacion/la-relacion-cliente-servidor/uri-urn-y-url.md)
           * [Packet Tracer - La Interacción del Cliente](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/16-servicios-de-la-capa-de-aplicacion/la-relacion-cliente-servidor/packet-tracer-la-interaccion-del-cliente.md)
-        * [Servicios de Aplicaciones de Red](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/16-servicios-de-la-capa-de-aplicacion/servicios-de-aplicaciones-de-red.md)
+        * [Servicios de Aplicaciones de Red](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/16-servicios-de-la-capa-de-aplicacion/servicios-de-aplicaciones-de-red/README.md)
+          * [Servicios de Aplicaciones de Red Comunes](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/16-servicios-de-la-capa-de-aplicacion/servicios-de-aplicaciones-de-red/servicios-de-aplicaciones-de-red-comunes.md)
