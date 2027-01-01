@@ -1,0 +1,5 @@
+# Webster - ¿Por Qué Debería Tomar este Módulo?
+
+Kishori intenta acceder a un sitio web con su computadora de escritorio en la estación de enfermería. Recibe un mensaje de error al intentar acceder al sitio. Verifica la conexión cableada y está bien. Ella usa su computadora portátil para intentar llegar al mismo sitio web sin éxito. En el escritorio, va al símbolo del sistema y hace ping a un sitio web diferente en Internet. Ahora se da cuenta de que no tiene ninguna conexión. Ella llama al departamento de TI. Madhav llega a la estación para seguir investigando el problema. Madhav hace ping a un sitio web. Kishori explica que ella ya lo intentó. Luego hace ping a la puerta de enlace predeterminada y recibe una respuesta. El router funciona. Es el ISP el que está fuera de servicio. Madhav está impresionado de que Kishori haya aprendido tanto en los últimos meses. Él le dice que debe solicitar esa promoción y que puede usarlo como referencia.
+
+¿Está listo para aprender algunos comandos de solución de problemas? ¡Sigue leyendo!
