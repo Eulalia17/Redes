@@ -314,3 +314,6 @@
           * [Descripción General de los Comandos de Solución de Problemas](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/17-utilidades-de-prueba-de-red/comandos-de-solucion-de-problemas/descripcion-general-de-los-comandos-de-solucion-de-problemas.md)
           * [El comando ipconfig](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/17-utilidades-de-prueba-de-red/comandos-de-solucion-de-problemas/el-comando-ipconfig.md)
           * [Packet Tracer - Usar el Comando ipconfig](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/17-utilidades-de-prueba-de-red/comandos-de-solucion-de-problemas/packet-tracer-usar-el-comando-ipconfig.md)
+          * [El comando ping](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/17-utilidades-de-prueba-de-red/comandos-de-solucion-de-problemas/el-comando-ping.md)
+          * [Resultados de ping](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/17-utilidades-de-prueba-de-red/comandos-de-solucion-de-problemas/resultados-de-ping.md)
+          * [Packet Tracer - Usar el Comando ping](it-skills/net-skills/networking-1-conceptos-basicos-de-redes/17-utilidades-de-prueba-de-red/comandos-de-solucion-de-problemas/packet-tracer-usar-el-comando-ping.md)
